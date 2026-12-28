@@ -1,0 +1,90 @@
+# ==========================================
+# MediAssist AI - Git Ignore Configuration
+# ==========================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service-account.json
+
+# Local Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Uploaded Medical Documents
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Private Medical Data
+private_data/
+patient_records/
+medical_records/
+backend/private_data/
+backend/patient_records/
+
+# Frontend Dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend Build Files
+dist/
+frontend/dist/
+frontend/.vite/
+coverage/
+
+# Package Manager Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.cache/
+tmp/
+temp/
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Local Testing Files
+test-results/
+playwright-report/
+
+# Keep Synthetic Demonstration Reports
+# sample_reports/ is intentionally NOT ignored.
+# Only fictional, non-sensitive data should be stored there.
